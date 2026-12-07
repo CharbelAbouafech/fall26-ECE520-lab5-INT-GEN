@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+[100000] PASS: Test 1: int_out is 0 during reset
+[160000] PASS: Test 2a: int_out asserted on sig_in rising edge
+[240000] PASS: Test 2a: only one event while sig_in held high 5 clocks
+[380000] PASS: Test 2b: int_out stays low when int_en = 0
+[540000] PASS: Test 3: int_out remains high without int_clr
+[560000] PASS: Test 3: int_out cleared by int_clr
+[600000] PASS: Test 4: interrupt pending before reset pulse
+[620000] PASS: Test 4: 1-clock reset pulse clears int_out
+All tests completed: ALL PASSED
+$finish called at time : 680 ns : File "C:/Users/Char/Desktop/Projects/ece520-lab5-int-gen/int_gen_caa/int_gen_caa.srcs/sim_1/new/tb_interrupt_generator.v" Line 146
