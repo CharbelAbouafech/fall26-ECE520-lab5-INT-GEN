@@ -1,4 +1,4 @@
-<img width="734" height="1096" alt="Screenshot 2026-12-07 132052" src="https://github.com/user-attachments/assets/a717a7ab-2af9-4144-a4e2-014fd1b8c7ca" /># ECE 520/L - Lab 5: Interrupt Generator
+# ECE 520/L - Lab 5: Interrupt Generator
 
 **Author: Charbel Abou Afech**
 
